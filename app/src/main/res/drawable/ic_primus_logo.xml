@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer soft halo -->
+    <path
+        android:pathData="M60,60m-58,0a58,58 0,1 1,116 0a58,58 0,1 1,-116 0"
+        android:fillAlpha="0.08"
+        android:fillColor="#00E5FF"/>
+
+    <!-- Mid halo -->
+    <path
+        android:pathData="M60,60m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0"
+        android:fillAlpha="0.12"
+        android:fillColor="#00E5FF"/>
+
+    <!-- Outer ring -->
+    <path
+        android:pathData="M60,60m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"
+        android:strokeWidth="2"
+        android:strokeColor="#00E5FF"
+        android:strokeAlpha="0.55"
+        android:fillColor="#00000000"/>
+
+    <!-- Inner ring -->
+    <path
+        android:pathData="M60,60m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#2E8BFF"
+        android:strokeAlpha="0.75"
+        android:fillColor="#00000000"/>
+
+    <!-- Core halo -->
+    <path
+        android:pathData="M60,60m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0"
+        android:fillAlpha="0.45"
+        android:fillColor="#2E8BFF"/>
+
+    <!-- Core bright -->
+    <path
+        android:pathData="M60,60m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"
+        android:fillColor="#7FFFFF"/>
+
+    <!-- Core center highlight -->
+    <path
+        android:pathData="M60,60m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.95"/>
+</vector>
