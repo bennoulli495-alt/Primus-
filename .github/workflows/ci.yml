@@ -30,7 +30,15 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
+          gradle-version: '8.9'
           cache-read-only: ${{ github.ref != 'refs/heads/main' }}
+
+      - name: Generate Gradle wrapper if missing
+        run: |
+          if [ ! -f gradlew ]; then
+            echo "gradlew not found — generating Gradle wrapper..."
+            gradle wrapper --gradle-version 8.9
+          fi
 
       - name: Make gradlew executable
         run: chmod +x gradlew
